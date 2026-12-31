@@ -1,14 +1,23 @@
 {
-  "generated_at": "2026-12-31T02:04:43.307757+00:00",
+  "generated_at": "2026-12-31T20:10:31.085462+00:00",
   "dates": [
+    {
+      "date": "2027-01-02",
+      "file": "2027-01-02.json",
+      "mobile_file": "2027-01-02.mobile.json",
+      "event_count": 91,
+      "archive_type": "FORWARD_NATIVE",
+      "decision_anchor_file": "decision_anchors/2027-01-02.json",
+      "decision_anchor_rows": 1
+    },
     {
       "date": "2027-01-01",
       "file": "2027-01-01.json",
       "mobile_file": "2027-01-01.mobile.json",
-      "event_count": 93,
+      "event_count": 165,
       "archive_type": "FORWARD_NATIVE",
       "decision_anchor_file": "decision_anchors/2027-01-01.json",
-      "decision_anchor_rows": 8
+      "decision_anchor_rows": 17
     },
     {
       "date": "2026-12-31",
