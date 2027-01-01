@@ -1,7 +1,7 @@
 {
   "schema_version": "basketball-decision-anchor-1.0",
   "date_bj": "2027-01-02",
-  "generated_at": "2026-12-31T20:10:30.295468+00:00",
+  "generated_at": "2027-01-01T02:10:43.192141+00:00",
   "source_kind": "PUBLISHED_FIRST_WRITE_PROJECTION",
   "locked_direction_policy": "FIRST_WRITE_WINS; DIRECTION_CHANGE_REVIEW_ONLY",
   "rows": [
@@ -7940,7 +7940,2432 @@
         ]
       },
       "anchor_status": "LOCKED_FIRST_WRITE",
-      "anchor_first_write_asof": "2026-12-31T20:04:27.938081+00:00"
+      "anchor_first_write_asof": "2026-12-31T20:04:27.938081+00:00",
+      "latest_revalidation": {
+        "asof": "2027-01-01T02:06:39.885469+00:00",
+        "event": {
+          "age_group": "SENIOR",
+          "bj_date": "2027-01-02",
+          "canonical_event_id": "7m:1357282",
+          "canonical_identity_ambiguous": false,
+          "canonical_team1_id": "nba:milwaukeebucks",
+          "canonical_team1_method": "EXPLICIT_CANONICAL_ID",
+          "canonical_team2_id": "nba:philadelphia76ers",
+          "canonical_team2_method": "EXPLICIT_CANONICAL_ID",
+          "competition_id": "7m-comp:3",
+          "competition_key": "NBA",
+          "discovery_sources": [
+            {
+              "source": "7M",
+              "source_url": "https://bdata.7m.com.cn/analyse/gb/1357282.shtml"
+            }
+          ],
+          "discovery_status": "MARKET_FOUND",
+          "event_id": "7m:1357282",
+          "format_id": "BASKETBALL",
+          "game_minutes": 48,
+          "game_minutes_source": "LEAGUE_RULE_PRIOR",
+          "game_minutes_used_in_pricing": false,
+          "gender": "MEN",
+          "home_adjustment_assumption": "NEUTRAL_UNLESS_VERIFIED",
+          "home_sign": 0,
+          "hours_to_start": 28.92557311361111,
+          "identity_raw_path": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/identity_1357282.raw",
+          "identity_verified": true,
+          "inventory_retained": true,
+          "league": "美国男子职业篮球联赛",
+          "league_family": "NBA",
+          "market_match_method": "DIRECT_ID",
+          "market_status": "MARKET_FOUND",
+          "market_ttl_seconds": 3600,
+          "model_family": "CLUB_MATURE",
+          "next_market_retry_at": null,
+          "observed_at": "2026-12-31T19:57:28.633766+00:00",
+          "pricing_inventory_status": "PRICEABLE_MARKET_PRESENT",
+          "region": "北美",
+          "season_phase": "UNKNOWN",
+          "source": "7M",
+          "source_event_id": "1357282",
+          "source_time_raw": "2027,01,02,09,00,00",
+          "source_timezone": "Asia/Shanghai",
+          "source_url": "https://bdata.7m.com.cn/analyse/gb/1357282.shtml",
+          "team1_id": "7m-team:14",
+          "team1_name": "密尔沃基雄鹿",
+          "team1_source_id": "14",
+          "team2_id": "7m-team:11",
+          "team2_name": "费城76人",
+          "team2_source_id": "11",
+          "time_basis": "7M page declares GMT+0800 unless otherwise labelled",
+          "tip_at": "2027-01-02T01:00:00+00:00",
+          "tip_time_bj": "2027-01-02T09:00:00+08:00",
+          "tip_time_utc": "2027-01-02T01:00:00+00:00",
+          "venue_status": "UNKNOWN"
+        },
+        "execution": {
+          "archive_type": "FORWARD_NATIVE",
+          "asof": "2026-12-31T20:04:27.938081+00:00",
+          "automated_execution_allowed": false,
+          "blockers": [],
+          "candidates": [
+            {
+              "bookmaker": "12",
+              "market_integrity": null,
+              "market_type": "SPREAD",
+              "quote_id": "b1b19116388fb8d58e34345e",
+              "quote_state": {
+                "age_seconds": 0.216487,
+                "fresh_observation": true,
+                "freshness_basis": "VERIFIED_CURRENT_BOARD_CAPTURE",
+                "last_change_age_seconds": 54243.938081,
+                "paper_quote_eligible": true,
+                "raw_observation": true,
+                "reasons": [],
+                "ttl_seconds": 3600,
+                "warnings": [
+                  "QUOTE_LAST_CHANGE_OLD"
+                ]
+              }
+            }
+          ],
+          "comparison_ready": true,
+          "comparison_rows": [
+            {
+              "adverse_ev": 0.10497132126313419,
+              "bookmaker": "12",
+              "break_even_win_probability": 0.5235602094240838,
+              "calibrated_probability": null,
+              "conditional_break_even_probability": 0.5235602094240838,
+              "conditional_edge": 0.05495880694404931,
+              "conditional_model_win_probability": 0.6390796250766131,
+              "decimal_odds": 1.9100000000000001,
+              "df": 7,
+              "direction_robust_80": true,
+              "edge_gate": {
+                "conditional_edge": 0.05495880694404931,
+                "conditional_edge_pass": true,
+                "conservative_ev": 0.10497132126313419,
+                "conservative_ev_pass": true,
+                "formal_edge_pass": true,
+                "minimum_conditional_edge": 0.025,
+                "minimum_conservative_ev": 0.025
+              },
+              "ev": 0.22064208389633105,
+              "information_risk": "LOW",
+              "line": 11.5,
+              "line_edge_points": 4.810424148780124,
+              "market_convergence_divergence": "UNCONFIRMED",
+              "market_disagreement_percentile": null,
+              "market_path": {
+                "CLOSE": null,
+                "FIRST_SEEN": null,
+                "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                "OPEN": null,
+                "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                "T-10": null,
+                "T-30": null,
+                "T-90": null
+              },
+              "market_path_status": "MARKET_PATH_PARTIAL",
+              "market_type": "SPREAD",
+              "model_market_gap_points": 4.810424148780124,
+              "ot_rule": "INCLUDING_OT",
+              "p_loss": 0.36092037492338697,
+              "p_push": 0.0,
+              "p_win": 0.6390796250766131,
+              "pricing_decomposition": {
+                "adjustment_layer": {
+                  "adjustment_applied": false,
+                  "layers": [
+                    {
+                      "adjustment_applied": false,
+                      "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "ROTATION_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    }
+                  ],
+                  "total_adjustment_points": 0,
+                  "unknown_layers": [
+                    "PLAYER_AVAILABILITY_ADJUSTMENT",
+                    "ROTATION_ADJUSTMENT",
+                    "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                  ]
+                },
+                "after_context_adjustment_margin": -6.689575851219876,
+                "after_deep_spread_calibration_margin": null,
+                "after_mean_calibration_margin": null,
+                "base_fair_spread": -6.689575851219876,
+                "base_residual_scale": 13,
+                "betting_fair_spread": -6.689575851219876,
+                "break_even_win_probability": 0.5235602094240838,
+                "calibrated_cover_probability": null,
+                "calibrated_fair_spread": null,
+                "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                "conditional_break_even_probability": 0.5235602094240838,
+                "context_uncertainty_multiplier": 1.1,
+                "deep_spread_residual_multiplier": null,
+                "expected_value": 0.22064208389633105,
+                "fair_center_interval_80": [
+                  -8.870963412541428,
+                  -4.508188289898324
+                ],
+                "fair_center_interval_95": [
+                  -10.02572023390574,
+                  -3.3534314685340116
+                ],
+                "fair_center_standard_error": 1.7021457582899242,
+                "final_cover_probability": 0.6390796250766131,
+                "final_spread_residual_scale": 14.3,
+                "game_outcome_prediction_interval_80": [
+                  -24.023137770109408,
+                  10.643986067669658
+                ],
+                "game_outcome_prediction_interval_95": [
+                  -35.4912808521112,
+                  22.11212914967144
+                ],
+                "injury_uncertainty_multiplier": 1.1,
+                "league_residual_multiplier": 1.0,
+                "line_edge_points": 4.810424148780124,
+                "market_spread": 11.5,
+                "model_market_gap": -18.189575851219878,
+                "model_version": "score-ridge-production-2.4.0",
+                "p_loss": 0.36092037492338697,
+                "p_push": 0.0,
+                "p_win": 0.6390796250766131,
+                "probability_edge": 0.11551941565252932,
+                "raw_cover_probability": 0.6390796250766131,
+                "raw_expected_away_score": 117.69306408976203,
+                "raw_expected_home_score": 111.00348823854216,
+                "raw_fair_spread": -6.689575851219876,
+                "raw_independent_margin": -6.689575851219876,
+                "raw_team1_line_gap": 4.810424148780124,
+                "raw_team_strength_away": 0.2292834036482003,
+                "raw_team_strength_home": -6.4602924475716765,
+                "residual_oos_N": 0,
+                "residual_source": "TIER_PRIOR",
+                "rotation_uncertainty_multiplier": 1.1,
+                "season_regime_multiplier": 1.0,
+                "selected_side": "TEAM1",
+                "selected_side_line_edge_points": 4.810424148780124,
+                "spread_data_quality": "DATA_QUALITY_C",
+                "student_t_df": 7,
+                "student_t_scale": 10.987005311470716,
+                "tier_residual_multiplier": 1.0
+              },
+              "probability_edge": 0.11551941565252932,
+              "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+              "probability_sum": 1.0,
+              "quote_id": "b1b19116388fb8d58e34345e",
+              "raw_team1_line_gap": 4.810424148780124,
+              "research_edge_pass": true,
+              "residual_N": null,
+              "residual_scale": 14.3,
+              "residual_source": "TIER_PRIOR",
+              "selected_side_line_edge_points": 4.810424148780124,
+              "selection": "TEAM1"
+            },
+            {
+              "adverse_ev": -0.4189109239850381,
+              "bookmaker": "12",
+              "break_even_win_probability": 0.5235602094240838,
+              "calibrated_probability": null,
+              "conditional_break_even_probability": 0.5235602094240838,
+              "conditional_edge": -0.219325091091643,
+              "conditional_model_win_probability": 0.36092037492338697,
+              "decimal_odds": 1.9100000000000001,
+              "df": 7,
+              "direction_robust_80": false,
+              "edge_gate": {
+                "conditional_edge": -0.219325091091643,
+                "conditional_edge_pass": false,
+                "conservative_ev": -0.4189109239850381,
+                "conservative_ev_pass": false,
+                "formal_edge_pass": false,
+                "minimum_conditional_edge": 0.025,
+                "minimum_conservative_ev": 0.025
+              },
+              "ev": -0.3106420838963309,
+              "information_risk": "LOW",
+              "line": -11.5,
+              "line_edge_points": -4.810424148780124,
+              "market_convergence_divergence": "UNCONFIRMED",
+              "market_disagreement_percentile": null,
+              "market_path": {
+                "CLOSE": null,
+                "FIRST_SEEN": null,
+                "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                "OPEN": null,
+                "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                "T-10": null,
+                "T-30": null,
+                "T-90": null
+              },
+              "market_path_status": "MARKET_PATH_PARTIAL",
+              "market_type": "SPREAD",
+              "model_market_gap_points": -4.810424148780124,
+              "ot_rule": "INCLUDING_OT",
+              "p_loss": 0.6390796250766131,
+              "p_push": 0.0,
+              "p_win": 0.36092037492338697,
+              "pricing_decomposition": {
+                "adjustment_layer": {
+                  "adjustment_applied": false,
+                  "layers": [
+                    {
+                      "adjustment_applied": false,
+                      "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "ROTATION_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    }
+                  ],
+                  "total_adjustment_points": 0,
+                  "unknown_layers": [
+                    "PLAYER_AVAILABILITY_ADJUSTMENT",
+                    "ROTATION_ADJUSTMENT",
+                    "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                  ]
+                },
+                "after_context_adjustment_margin": -6.689575851219876,
+                "after_deep_spread_calibration_margin": null,
+                "after_mean_calibration_margin": null,
+                "base_fair_spread": -6.689575851219876,
+                "base_residual_scale": 13,
+                "betting_fair_spread": -6.689575851219876,
+                "break_even_win_probability": 0.5235602094240838,
+                "calibrated_cover_probability": null,
+                "calibrated_fair_spread": null,
+                "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                "conditional_break_even_probability": 0.5235602094240838,
+                "context_uncertainty_multiplier": 1.1,
+                "deep_spread_residual_multiplier": null,
+                "expected_value": -0.3106420838963309,
+                "fair_center_interval_80": [
+                  -8.870963412541428,
+                  -4.508188289898324
+                ],
+                "fair_center_interval_95": [
+                  -10.02572023390574,
+                  -3.3534314685340116
+                ],
+                "fair_center_standard_error": 1.7021457582899242,
+                "final_cover_probability": 0.36092037492338697,
+                "final_spread_residual_scale": 14.3,
+                "game_outcome_prediction_interval_80": [
+                  -24.023137770109408,
+                  10.643986067669658
+                ],
+                "game_outcome_prediction_interval_95": [
+                  -35.4912808521112,
+                  22.11212914967144
+                ],
+                "injury_uncertainty_multiplier": 1.1,
+                "league_residual_multiplier": 1.0,
+                "line_edge_points": -4.810424148780124,
+                "market_spread": 11.5,
+                "model_market_gap": -18.189575851219878,
+                "model_version": "score-ridge-production-2.4.0",
+                "p_loss": 0.6390796250766131,
+                "p_push": 0.0,
+                "p_win": 0.36092037492338697,
+                "probability_edge": -0.1626398345006968,
+                "raw_cover_probability": 0.36092037492338697,
+                "raw_expected_away_score": 117.69306408976203,
+                "raw_expected_home_score": 111.00348823854216,
+                "raw_fair_spread": -6.689575851219876,
+                "raw_independent_margin": -6.689575851219876,
+                "raw_team1_line_gap": 4.810424148780124,
+                "raw_team_strength_away": 0.2292834036482003,
+                "raw_team_strength_home": -6.4602924475716765,
+                "residual_oos_N": 0,
+                "residual_source": "TIER_PRIOR",
+                "rotation_uncertainty_multiplier": 1.1,
+                "season_regime_multiplier": 1.0,
+                "selected_side": "TEAM2",
+                "selected_side_line_edge_points": -4.810424148780124,
+                "spread_data_quality": "DATA_QUALITY_C",
+                "student_t_df": 7,
+                "student_t_scale": 10.987005311470716,
+                "tier_residual_multiplier": 1.0
+              },
+              "probability_edge": -0.1626398345006968,
+              "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+              "probability_sum": 1.0,
+              "quote_id": "b1b19116388fb8d58e34345e",
+              "raw_team1_line_gap": 4.810424148780124,
+              "research_edge_pass": false,
+              "residual_N": null,
+              "residual_scale": 14.3,
+              "residual_source": "TIER_PRIOR",
+              "selected_side_line_edge_points": -4.810424148780124,
+              "selection": "TEAM2"
+            }
+          ],
+          "display_action": "手动实盘候选",
+          "ev": 0.22064208389633105,
+          "event_id": "7m:1357282",
+          "execution_lifecycle": {
+            "automated_execution_allowed": false,
+            "entry_phase": "SIGNAL_BEFORE_EARLY_WINDOW",
+            "execution_mode": "MANUAL_LIVE",
+            "late_recheck_required_at_minutes": [
+              30,
+              10,
+              5
+            ],
+            "manual_order_required": true,
+            "minutes_before_tip_at_entry": 1735.5343653166667,
+            "real_execution_allowed": true,
+            "threshold_source": "INITIAL_PRIOR"
+          },
+          "execution_mode": "MANUAL_LIVE",
+          "fair_spread_decomposition": {
+            "adjustment_layer": {
+              "adjustment_applied": false,
+              "layers": [
+                {
+                  "adjustment_applied": false,
+                  "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                  "reason": "DATA_UNAVAILABLE",
+                  "status": "UNKNOWN",
+                  "value_points": null
+                },
+                {
+                  "adjustment_applied": false,
+                  "layer": "ROTATION_ADJUSTMENT",
+                  "reason": "DATA_UNAVAILABLE",
+                  "status": "UNKNOWN",
+                  "value_points": null
+                },
+                {
+                  "adjustment_applied": false,
+                  "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                  "reason": "DATA_UNAVAILABLE",
+                  "status": "UNKNOWN",
+                  "value_points": null
+                }
+              ],
+              "total_adjustment_points": 0,
+              "unknown_layers": [
+                "PLAYER_AVAILABILITY_ADJUSTMENT",
+                "ROTATION_ADJUSTMENT",
+                "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+              ]
+            },
+            "after_context_adjustment_margin": -6.689575851219876,
+            "after_deep_spread_calibration_margin": null,
+            "after_mean_calibration_margin": null,
+            "base_fair_spread": -6.689575851219876,
+            "base_residual_scale": 13,
+            "betting_fair_spread": -6.689575851219876,
+            "break_even_win_probability": 0.5235602094240838,
+            "calibrated_cover_probability": null,
+            "calibrated_fair_spread": null,
+            "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+            "conditional_break_even_probability": 0.5235602094240838,
+            "context_uncertainty_multiplier": 1.1,
+            "deep_spread_residual_multiplier": null,
+            "expected_value": 0.22064208389633105,
+            "fair_center_interval_80": [
+              -8.870963412541428,
+              -4.508188289898324
+            ],
+            "fair_center_interval_95": [
+              -10.02572023390574,
+              -3.3534314685340116
+            ],
+            "fair_center_standard_error": 1.7021457582899242,
+            "final_cover_probability": 0.6390796250766131,
+            "final_spread_residual_scale": 14.3,
+            "game_outcome_prediction_interval_80": [
+              -24.023137770109408,
+              10.643986067669658
+            ],
+            "game_outcome_prediction_interval_95": [
+              -35.4912808521112,
+              22.11212914967144
+            ],
+            "injury_uncertainty_multiplier": 1.1,
+            "league_residual_multiplier": 1.0,
+            "line_edge_points": 4.810424148780124,
+            "market_spread": 11.5,
+            "model_market_gap": -18.189575851219878,
+            "model_version": "score-ridge-production-2.4.0",
+            "p_loss": 0.36092037492338697,
+            "p_push": 0.0,
+            "p_win": 0.6390796250766131,
+            "probability_edge": 0.11551941565252932,
+            "raw_cover_probability": 0.6390796250766131,
+            "raw_expected_away_score": 117.69306408976203,
+            "raw_expected_home_score": 111.00348823854216,
+            "raw_fair_spread": -6.689575851219876,
+            "raw_independent_margin": -6.689575851219876,
+            "raw_team1_line_gap": 4.810424148780124,
+            "raw_team_strength_away": 0.2292834036482003,
+            "raw_team_strength_home": -6.4602924475716765,
+            "residual_oos_N": 0,
+            "residual_source": "TIER_PRIOR",
+            "rotation_uncertainty_multiplier": 1.1,
+            "season_regime_multiplier": 1.0,
+            "selected_side": "TEAM1",
+            "selected_side_line_edge_points": 4.810424148780124,
+            "spread_data_quality": "DATA_QUALITY_C",
+            "student_t_df": 7,
+            "student_t_scale": 10.987005311470716,
+            "tier_residual_multiplier": 1.0
+          },
+          "feature_isolation_verified": true,
+          "forecast_fingerprint": "0126b83c5794e0b9afb3fe2234fe9a7d5896f7f5f6d70a9eeb4c02fb23efaa57",
+          "kelly_usable": false,
+          "learning_classification": {
+            "event_shadow_level": "QUALIFIED_SHADOW",
+            "markets": {
+              "SPREAD": {
+                "comparable": true,
+                "confidence_penalty": 0.0,
+                "data_pipeline_failure": false,
+                "edge": true,
+                "edge_thresholds_unchanged": true,
+                "evidence_reasons": [],
+                "existing_qualified_first_write": false,
+                "final_probability": 0.6390796250766131,
+                "hard_blocked": false,
+                "market_type": "SPREAD",
+                "model_state": "EDGE",
+                "provisional_residual_scale_multiplier": 1.0,
+                "raw_probability": 0.6390796250766131,
+                "real_execution_allowed": false,
+                "selected": {
+                  "adverse_ev": 0.10497132126313419,
+                  "bookmaker": "12",
+                  "break_even_win_probability": 0.5235602094240838,
+                  "calibrated_probability": null,
+                  "conditional_break_even_probability": 0.5235602094240838,
+                  "conditional_edge": 0.05495880694404931,
+                  "conditional_model_win_probability": 0.6390796250766131,
+                  "decimal_odds": 1.9100000000000001,
+                  "df": 7,
+                  "direction_robust_80": true,
+                  "edge_gate": {
+                    "conditional_edge": 0.05495880694404931,
+                    "conditional_edge_pass": true,
+                    "conservative_ev": 0.10497132126313419,
+                    "conservative_ev_pass": true,
+                    "formal_edge_pass": true,
+                    "minimum_conditional_edge": 0.025,
+                    "minimum_conservative_ev": 0.025
+                  },
+                  "ev": 0.22064208389633105,
+                  "information_risk": "LOW",
+                  "line": 11.5,
+                  "line_edge_points": 4.810424148780124,
+                  "market_convergence_divergence": "UNCONFIRMED",
+                  "market_disagreement_percentile": null,
+                  "market_path": {
+                    "CLOSE": null,
+                    "FIRST_SEEN": null,
+                    "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                    "OPEN": null,
+                    "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                    "T-10": null,
+                    "T-30": null,
+                    "T-90": null
+                  },
+                  "market_path_status": "MARKET_PATH_PARTIAL",
+                  "market_type": "SPREAD",
+                  "model_market_gap_points": 4.810424148780124,
+                  "ot_rule": "INCLUDING_OT",
+                  "p_loss": 0.36092037492338697,
+                  "p_push": 0.0,
+                  "p_win": 0.6390796250766131,
+                  "pricing_decomposition": {
+                    "adjustment_layer": {
+                      "adjustment_applied": false,
+                      "layers": [
+                        {
+                          "adjustment_applied": false,
+                          "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        },
+                        {
+                          "adjustment_applied": false,
+                          "layer": "ROTATION_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        },
+                        {
+                          "adjustment_applied": false,
+                          "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        }
+                      ],
+                      "total_adjustment_points": 0,
+                      "unknown_layers": [
+                        "PLAYER_AVAILABILITY_ADJUSTMENT",
+                        "ROTATION_ADJUSTMENT",
+                        "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                      ]
+                    },
+                    "after_context_adjustment_margin": -6.689575851219876,
+                    "after_deep_spread_calibration_margin": null,
+                    "after_mean_calibration_margin": null,
+                    "base_fair_spread": -6.689575851219876,
+                    "base_residual_scale": 13,
+                    "betting_fair_spread": -6.689575851219876,
+                    "break_even_win_probability": 0.5235602094240838,
+                    "calibrated_cover_probability": null,
+                    "calibrated_fair_spread": null,
+                    "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                    "conditional_break_even_probability": 0.5235602094240838,
+                    "context_uncertainty_multiplier": 1.1,
+                    "deep_spread_residual_multiplier": null,
+                    "expected_value": 0.22064208389633105,
+                    "fair_center_interval_80": [
+                      -8.870963412541428,
+                      -4.508188289898324
+                    ],
+                    "fair_center_interval_95": [
+                      -10.02572023390574,
+                      -3.3534314685340116
+                    ],
+                    "fair_center_standard_error": 1.7021457582899242,
+                    "final_cover_probability": 0.6390796250766131,
+                    "final_spread_residual_scale": 14.3,
+                    "game_outcome_prediction_interval_80": [
+                      -24.023137770109408,
+                      10.643986067669658
+                    ],
+                    "game_outcome_prediction_interval_95": [
+                      -35.4912808521112,
+                      22.11212914967144
+                    ],
+                    "injury_uncertainty_multiplier": 1.1,
+                    "league_residual_multiplier": 1.0,
+                    "line_edge_points": 4.810424148780124,
+                    "market_spread": 11.5,
+                    "model_market_gap": -18.189575851219878,
+                    "model_version": "score-ridge-production-2.4.0",
+                    "p_loss": 0.36092037492338697,
+                    "p_push": 0.0,
+                    "p_win": 0.6390796250766131,
+                    "probability_edge": 0.11551941565252932,
+                    "raw_cover_probability": 0.6390796250766131,
+                    "raw_expected_away_score": 117.69306408976203,
+                    "raw_expected_home_score": 111.00348823854216,
+                    "raw_fair_spread": -6.689575851219876,
+                    "raw_independent_margin": -6.689575851219876,
+                    "raw_team1_line_gap": 4.810424148780124,
+                    "raw_team_strength_away": 0.2292834036482003,
+                    "raw_team_strength_home": -6.4602924475716765,
+                    "residual_oos_N": 0,
+                    "residual_source": "TIER_PRIOR",
+                    "rotation_uncertainty_multiplier": 1.1,
+                    "season_regime_multiplier": 1.0,
+                    "selected_side": "TEAM1",
+                    "selected_side_line_edge_points": 4.810424148780124,
+                    "spread_data_quality": "DATA_QUALITY_C",
+                    "student_t_df": 7,
+                    "student_t_scale": 10.987005311470716,
+                    "tier_residual_multiplier": 1.0
+                  },
+                  "probability_edge": 0.11551941565252932,
+                  "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                  "probability_sum": 1.0,
+                  "quote_id": "b1b19116388fb8d58e34345e",
+                  "raw_team1_line_gap": 4.810424148780124,
+                  "research_edge_pass": true,
+                  "residual_N": null,
+                  "residual_scale": 14.3,
+                  "residual_source": "TIER_PRIOR",
+                  "selected_side_line_edge_points": 4.810424148780124,
+                  "selection": "TEAM1"
+                },
+                "shadow_level": "QUALIFIED_SHADOW",
+                "strategy_return_eligible": true,
+                "uncertainty_penalty": 0.0
+              },
+              "TOTAL": {
+                "comparable": true,
+                "confidence_penalty": 0.0,
+                "data_pipeline_failure": false,
+                "edge": false,
+                "edge_thresholds_unchanged": true,
+                "evidence_reasons": [
+                  {
+                    "class": "SOFT_MISSING",
+                    "reason": "INJURY_UNKNOWN"
+                  },
+                  {
+                    "class": "SOFT_MISSING",
+                    "reason": "LINEUP_UNKNOWN"
+                  },
+                  {
+                    "class": "SOFT_MISSING",
+                    "reason": "LATE_GAME_FOUL_EVIDENCE_MISSING"
+                  }
+                ],
+                "existing_qualified_first_write": false,
+                "final_probability": 0.6117534740136279,
+                "hard_blocked": false,
+                "market_type": "TOTAL",
+                "model_state": "LEAN",
+                "provisional_residual_scale_multiplier": 1.0,
+                "raw_probability": 0.6117534740136279,
+                "real_execution_allowed": false,
+                "selected": {
+                  "adverse_ev": 0.040967299772534216,
+                  "bookmaker": "12",
+                  "break_even_win_probability": 0.5263157894736842,
+                  "calibrated_probability": null,
+                  "conditional_break_even_probability": 0.5263157894736842,
+                  "conditional_edge": 0.021561736722386482,
+                  "conditional_model_win_probability": 0.6117534740136279,
+                  "decimal_odds": 1.9,
+                  "df": 7,
+                  "direction_robust_80": null,
+                  "edge_gate": {
+                    "conditional_edge": 0.021561736722386482,
+                    "conditional_edge_pass": false,
+                    "conservative_ev": 0.040967299772534216,
+                    "conservative_ev_pass": true,
+                    "formal_edge_pass": false,
+                    "minimum_conditional_edge": 0.025,
+                    "minimum_conservative_ev": 0.025
+                  },
+                  "ev": 0.16233160062589286,
+                  "information_risk": "LOW",
+                  "line": 223.5,
+                  "line_edge_points": 5.196552328304193,
+                  "market_convergence_divergence": "UNCONFIRMED",
+                  "market_disagreement_percentile": null,
+                  "market_path": {
+                    "CLOSE": null,
+                    "FIRST_SEEN": null,
+                    "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                    "OPEN": null,
+                    "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                    "T-10": null,
+                    "T-30": null,
+                    "T-90": null
+                  },
+                  "market_path_status": "MARKET_PATH_PARTIAL",
+                  "market_type": "TOTAL",
+                  "model_market_gap_points": 5.196552328304193,
+                  "ot_rule": "INCLUDING_OT",
+                  "p_loss": 0.38824652598637216,
+                  "p_push": 0.0,
+                  "p_win": 0.6117534740136279,
+                  "probability_edge": 0.08543768453994371,
+                  "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                  "probability_sum": 1.0,
+                  "quote_id": "05a9820943ad2e1f61333f3e",
+                  "raw_team1_line_gap": null,
+                  "research_edge_pass": false,
+                  "residual_N": null,
+                  "residual_scale": 20.83725,
+                  "residual_source": "TIER_PRIOR",
+                  "selected_side_line_edge_points": 5.196552328304193,
+                  "selection": "OVER"
+                },
+                "shadow_level": "RESEARCH_SIGNAL",
+                "strategy_return_eligible": false,
+                "uncertainty_penalty": 0.0
+              }
+            },
+            "qualified_definition": "UNCHANGED_CHAMPION_EVIDENCE_GATE",
+            "real_execution_allowed": false,
+            "schema_version": "shadow-learning-1.0"
+          },
+          "manual_execution_state": "MANUAL_LIVE_CANDIDATE",
+          "manual_order_required": true,
+          "market_decisions": {
+            "SPREAD": {
+              "archive_type": "FORWARD_NATIVE",
+              "asof": "2026-12-31T20:04:27.938081+00:00",
+              "automated_execution_allowed": false,
+              "blockers": [],
+              "candidates": [
+                {
+                  "bookmaker": "12",
+                  "market_integrity": null,
+                  "market_type": "SPREAD",
+                  "quote_id": "b1b19116388fb8d58e34345e",
+                  "quote_state": {
+                    "age_seconds": 0.216487,
+                    "fresh_observation": true,
+                    "freshness_basis": "VERIFIED_CURRENT_BOARD_CAPTURE",
+                    "last_change_age_seconds": 54243.938081,
+                    "paper_quote_eligible": true,
+                    "raw_observation": true,
+                    "reasons": [],
+                    "ttl_seconds": 3600,
+                    "warnings": [
+                      "QUOTE_LAST_CHANGE_OLD"
+                    ]
+                  }
+                }
+              ],
+              "comparison_ready": true,
+              "comparison_rows": [
+                {
+                  "adverse_ev": 0.10497132126313419,
+                  "bookmaker": "12",
+                  "break_even_win_probability": 0.5235602094240838,
+                  "calibrated_probability": null,
+                  "conditional_break_even_probability": 0.5235602094240838,
+                  "conditional_edge": 0.05495880694404931,
+                  "conditional_model_win_probability": 0.6390796250766131,
+                  "decimal_odds": 1.9100000000000001,
+                  "df": 7,
+                  "direction_robust_80": true,
+                  "edge_gate": {
+                    "conditional_edge": 0.05495880694404931,
+                    "conditional_edge_pass": true,
+                    "conservative_ev": 0.10497132126313419,
+                    "conservative_ev_pass": true,
+                    "formal_edge_pass": true,
+                    "minimum_conditional_edge": 0.025,
+                    "minimum_conservative_ev": 0.025
+                  },
+                  "ev": 0.22064208389633105,
+                  "information_risk": "LOW",
+                  "line": 11.5,
+                  "line_edge_points": 4.810424148780124,
+                  "market_convergence_divergence": "UNCONFIRMED",
+                  "market_disagreement_percentile": null,
+                  "market_path": {
+                    "CLOSE": null,
+                    "FIRST_SEEN": null,
+                    "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                    "OPEN": null,
+                    "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                    "T-10": null,
+                    "T-30": null,
+                    "T-90": null
+                  },
+                  "market_path_status": "MARKET_PATH_PARTIAL",
+                  "market_type": "SPREAD",
+                  "model_market_gap_points": 4.810424148780124,
+                  "ot_rule": "INCLUDING_OT",
+                  "p_loss": 0.36092037492338697,
+                  "p_push": 0.0,
+                  "p_win": 0.6390796250766131,
+                  "pricing_decomposition": {
+                    "adjustment_layer": {
+                      "adjustment_applied": false,
+                      "layers": [
+                        {
+                          "adjustment_applied": false,
+                          "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        },
+                        {
+                          "adjustment_applied": false,
+                          "layer": "ROTATION_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        },
+                        {
+                          "adjustment_applied": false,
+                          "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        }
+                      ],
+                      "total_adjustment_points": 0,
+                      "unknown_layers": [
+                        "PLAYER_AVAILABILITY_ADJUSTMENT",
+                        "ROTATION_ADJUSTMENT",
+                        "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                      ]
+                    },
+                    "after_context_adjustment_margin": -6.689575851219876,
+                    "after_deep_spread_calibration_margin": null,
+                    "after_mean_calibration_margin": null,
+                    "base_fair_spread": -6.689575851219876,
+                    "base_residual_scale": 13,
+                    "betting_fair_spread": -6.689575851219876,
+                    "break_even_win_probability": 0.5235602094240838,
+                    "calibrated_cover_probability": null,
+                    "calibrated_fair_spread": null,
+                    "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                    "conditional_break_even_probability": 0.5235602094240838,
+                    "context_uncertainty_multiplier": 1.1,
+                    "deep_spread_residual_multiplier": null,
+                    "expected_value": 0.22064208389633105,
+                    "fair_center_interval_80": [
+                      -8.870963412541428,
+                      -4.508188289898324
+                    ],
+                    "fair_center_interval_95": [
+                      -10.02572023390574,
+                      -3.3534314685340116
+                    ],
+                    "fair_center_standard_error": 1.7021457582899242,
+                    "final_cover_probability": 0.6390796250766131,
+                    "final_spread_residual_scale": 14.3,
+                    "game_outcome_prediction_interval_80": [
+                      -24.023137770109408,
+                      10.643986067669658
+                    ],
+                    "game_outcome_prediction_interval_95": [
+                      -35.4912808521112,
+                      22.11212914967144
+                    ],
+                    "injury_uncertainty_multiplier": 1.1,
+                    "league_residual_multiplier": 1.0,
+                    "line_edge_points": 4.810424148780124,
+                    "market_spread": 11.5,
+                    "model_market_gap": -18.189575851219878,
+                    "model_version": "score-ridge-production-2.4.0",
+                    "p_loss": 0.36092037492338697,
+                    "p_push": 0.0,
+                    "p_win": 0.6390796250766131,
+                    "probability_edge": 0.11551941565252932,
+                    "raw_cover_probability": 0.6390796250766131,
+                    "raw_expected_away_score": 117.69306408976203,
+                    "raw_expected_home_score": 111.00348823854216,
+                    "raw_fair_spread": -6.689575851219876,
+                    "raw_independent_margin": -6.689575851219876,
+                    "raw_team1_line_gap": 4.810424148780124,
+                    "raw_team_strength_away": 0.2292834036482003,
+                    "raw_team_strength_home": -6.4602924475716765,
+                    "residual_oos_N": 0,
+                    "residual_source": "TIER_PRIOR",
+                    "rotation_uncertainty_multiplier": 1.1,
+                    "season_regime_multiplier": 1.0,
+                    "selected_side": "TEAM1",
+                    "selected_side_line_edge_points": 4.810424148780124,
+                    "spread_data_quality": "DATA_QUALITY_C",
+                    "student_t_df": 7,
+                    "student_t_scale": 10.987005311470716,
+                    "tier_residual_multiplier": 1.0
+                  },
+                  "probability_edge": 0.11551941565252932,
+                  "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                  "probability_sum": 1.0,
+                  "quote_id": "b1b19116388fb8d58e34345e",
+                  "raw_team1_line_gap": 4.810424148780124,
+                  "research_edge_pass": true,
+                  "residual_N": null,
+                  "residual_scale": 14.3,
+                  "residual_source": "TIER_PRIOR",
+                  "selected_side_line_edge_points": 4.810424148780124,
+                  "selection": "TEAM1"
+                },
+                {
+                  "adverse_ev": -0.4189109239850381,
+                  "bookmaker": "12",
+                  "break_even_win_probability": 0.5235602094240838,
+                  "calibrated_probability": null,
+                  "conditional_break_even_probability": 0.5235602094240838,
+                  "conditional_edge": -0.219325091091643,
+                  "conditional_model_win_probability": 0.36092037492338697,
+                  "decimal_odds": 1.9100000000000001,
+                  "df": 7,
+                  "direction_robust_80": false,
+                  "edge_gate": {
+                    "conditional_edge": -0.219325091091643,
+                    "conditional_edge_pass": false,
+                    "conservative_ev": -0.4189109239850381,
+                    "conservative_ev_pass": false,
+                    "formal_edge_pass": false,
+                    "minimum_conditional_edge": 0.025,
+                    "minimum_conservative_ev": 0.025
+                  },
+                  "ev": -0.3106420838963309,
+                  "information_risk": "LOW",
+                  "line": -11.5,
+                  "line_edge_points": -4.810424148780124,
+                  "market_convergence_divergence": "UNCONFIRMED",
+                  "market_disagreement_percentile": null,
+                  "market_path": {
+                    "CLOSE": null,
+                    "FIRST_SEEN": null,
+                    "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                    "OPEN": null,
+                    "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                    "T-10": null,
+                    "T-30": null,
+                    "T-90": null
+                  },
+                  "market_path_status": "MARKET_PATH_PARTIAL",
+                  "market_type": "SPREAD",
+                  "model_market_gap_points": -4.810424148780124,
+                  "ot_rule": "INCLUDING_OT",
+                  "p_loss": 0.6390796250766131,
+                  "p_push": 0.0,
+                  "p_win": 0.36092037492338697,
+                  "pricing_decomposition": {
+                    "adjustment_layer": {
+                      "adjustment_applied": false,
+                      "layers": [
+                        {
+                          "adjustment_applied": false,
+                          "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        },
+                        {
+                          "adjustment_applied": false,
+                          "layer": "ROTATION_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        },
+                        {
+                          "adjustment_applied": false,
+                          "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                          "reason": "DATA_UNAVAILABLE",
+                          "status": "UNKNOWN",
+                          "value_points": null
+                        }
+                      ],
+                      "total_adjustment_points": 0,
+                      "unknown_layers": [
+                        "PLAYER_AVAILABILITY_ADJUSTMENT",
+                        "ROTATION_ADJUSTMENT",
+                        "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                      ]
+                    },
+                    "after_context_adjustment_margin": -6.689575851219876,
+                    "after_deep_spread_calibration_margin": null,
+                    "after_mean_calibration_margin": null,
+                    "base_fair_spread": -6.689575851219876,
+                    "base_residual_scale": 13,
+                    "betting_fair_spread": -6.689575851219876,
+                    "break_even_win_probability": 0.5235602094240838,
+                    "calibrated_cover_probability": null,
+                    "calibrated_fair_spread": null,
+                    "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                    "conditional_break_even_probability": 0.5235602094240838,
+                    "context_uncertainty_multiplier": 1.1,
+                    "deep_spread_residual_multiplier": null,
+                    "expected_value": -0.3106420838963309,
+                    "fair_center_interval_80": [
+                      -8.870963412541428,
+                      -4.508188289898324
+                    ],
+                    "fair_center_interval_95": [
+                      -10.02572023390574,
+                      -3.3534314685340116
+                    ],
+                    "fair_center_standard_error": 1.7021457582899242,
+                    "final_cover_probability": 0.36092037492338697,
+                    "final_spread_residual_scale": 14.3,
+                    "game_outcome_prediction_interval_80": [
+                      -24.023137770109408,
+                      10.643986067669658
+                    ],
+                    "game_outcome_prediction_interval_95": [
+                      -35.4912808521112,
+                      22.11212914967144
+                    ],
+                    "injury_uncertainty_multiplier": 1.1,
+                    "league_residual_multiplier": 1.0,
+                    "line_edge_points": -4.810424148780124,
+                    "market_spread": 11.5,
+                    "model_market_gap": -18.189575851219878,
+                    "model_version": "score-ridge-production-2.4.0",
+                    "p_loss": 0.6390796250766131,
+                    "p_push": 0.0,
+                    "p_win": 0.36092037492338697,
+                    "probability_edge": -0.1626398345006968,
+                    "raw_cover_probability": 0.36092037492338697,
+                    "raw_expected_away_score": 117.69306408976203,
+                    "raw_expected_home_score": 111.00348823854216,
+                    "raw_fair_spread": -6.689575851219876,
+                    "raw_independent_margin": -6.689575851219876,
+                    "raw_team1_line_gap": 4.810424148780124,
+                    "raw_team_strength_away": 0.2292834036482003,
+                    "raw_team_strength_home": -6.4602924475716765,
+                    "residual_oos_N": 0,
+                    "residual_source": "TIER_PRIOR",
+                    "rotation_uncertainty_multiplier": 1.1,
+                    "season_regime_multiplier": 1.0,
+                    "selected_side": "TEAM2",
+                    "selected_side_line_edge_points": -4.810424148780124,
+                    "spread_data_quality": "DATA_QUALITY_C",
+                    "student_t_df": 7,
+                    "student_t_scale": 10.987005311470716,
+                    "tier_residual_multiplier": 1.0
+                  },
+                  "probability_edge": -0.1626398345006968,
+                  "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                  "probability_sum": 1.0,
+                  "quote_id": "b1b19116388fb8d58e34345e",
+                  "raw_team1_line_gap": 4.810424148780124,
+                  "research_edge_pass": false,
+                  "residual_N": null,
+                  "residual_scale": 14.3,
+                  "residual_source": "TIER_PRIOR",
+                  "selected_side_line_edge_points": -4.810424148780124,
+                  "selection": "TEAM2"
+                }
+              ],
+              "display_action": "手动实盘候选",
+              "ev": 0.22064208389633105,
+              "event_id": "7m:1357282",
+              "execution_mode": "MANUAL_LIVE",
+              "fair_spread_decomposition": {
+                "adjustment_layer": {
+                  "adjustment_applied": false,
+                  "layers": [
+                    {
+                      "adjustment_applied": false,
+                      "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "ROTATION_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    }
+                  ],
+                  "total_adjustment_points": 0,
+                  "unknown_layers": [
+                    "PLAYER_AVAILABILITY_ADJUSTMENT",
+                    "ROTATION_ADJUSTMENT",
+                    "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                  ]
+                },
+                "after_context_adjustment_margin": -6.689575851219876,
+                "after_deep_spread_calibration_margin": null,
+                "after_mean_calibration_margin": null,
+                "base_fair_spread": -6.689575851219876,
+                "base_residual_scale": 13,
+                "betting_fair_spread": -6.689575851219876,
+                "break_even_win_probability": 0.5235602094240838,
+                "calibrated_cover_probability": null,
+                "calibrated_fair_spread": null,
+                "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                "conditional_break_even_probability": 0.5235602094240838,
+                "context_uncertainty_multiplier": 1.1,
+                "deep_spread_residual_multiplier": null,
+                "expected_value": 0.22064208389633105,
+                "fair_center_interval_80": [
+                  -8.870963412541428,
+                  -4.508188289898324
+                ],
+                "fair_center_interval_95": [
+                  -10.02572023390574,
+                  -3.3534314685340116
+                ],
+                "fair_center_standard_error": 1.7021457582899242,
+                "final_cover_probability": 0.6390796250766131,
+                "final_spread_residual_scale": 14.3,
+                "game_outcome_prediction_interval_80": [
+                  -24.023137770109408,
+                  10.643986067669658
+                ],
+                "game_outcome_prediction_interval_95": [
+                  -35.4912808521112,
+                  22.11212914967144
+                ],
+                "injury_uncertainty_multiplier": 1.1,
+                "league_residual_multiplier": 1.0,
+                "line_edge_points": 4.810424148780124,
+                "market_spread": 11.5,
+                "model_market_gap": -18.189575851219878,
+                "model_version": "score-ridge-production-2.4.0",
+                "p_loss": 0.36092037492338697,
+                "p_push": 0.0,
+                "p_win": 0.6390796250766131,
+                "probability_edge": 0.11551941565252932,
+                "raw_cover_probability": 0.6390796250766131,
+                "raw_expected_away_score": 117.69306408976203,
+                "raw_expected_home_score": 111.00348823854216,
+                "raw_fair_spread": -6.689575851219876,
+                "raw_independent_margin": -6.689575851219876,
+                "raw_team1_line_gap": 4.810424148780124,
+                "raw_team_strength_away": 0.2292834036482003,
+                "raw_team_strength_home": -6.4602924475716765,
+                "residual_oos_N": 0,
+                "residual_source": "TIER_PRIOR",
+                "rotation_uncertainty_multiplier": 1.1,
+                "season_regime_multiplier": 1.0,
+                "selected_side": "TEAM1",
+                "selected_side_line_edge_points": 4.810424148780124,
+                "spread_data_quality": "DATA_QUALITY_C",
+                "student_t_df": 7,
+                "student_t_scale": 10.987005311470716,
+                "tier_residual_multiplier": 1.0
+              },
+              "kelly_usable": false,
+              "manual_execution_state": "MANUAL_LIVE_CANDIDATE",
+              "manual_order_required": true,
+              "market_integrity": {},
+              "model_state": "EDGE",
+              "real_bet_flag": false,
+              "real_execution_allowed": true,
+              "real_stake": 0,
+              "selected": {
+                "adverse_ev": 0.10497132126313419,
+                "bookmaker": "12",
+                "break_even_win_probability": 0.5235602094240838,
+                "calibrated_probability": null,
+                "conditional_break_even_probability": 0.5235602094240838,
+                "conditional_edge": 0.05495880694404931,
+                "conditional_model_win_probability": 0.6390796250766131,
+                "decimal_odds": 1.9100000000000001,
+                "df": 7,
+                "direction_robust_80": true,
+                "edge_gate": {
+                  "conditional_edge": 0.05495880694404931,
+                  "conditional_edge_pass": true,
+                  "conservative_ev": 0.10497132126313419,
+                  "conservative_ev_pass": true,
+                  "formal_edge_pass": true,
+                  "minimum_conditional_edge": 0.025,
+                  "minimum_conservative_ev": 0.025
+                },
+                "ev": 0.22064208389633105,
+                "information_risk": "LOW",
+                "line": 11.5,
+                "line_edge_points": 4.810424148780124,
+                "market_convergence_divergence": "UNCONFIRMED",
+                "market_disagreement_percentile": null,
+                "market_path": {
+                  "CLOSE": null,
+                  "FIRST_SEEN": null,
+                  "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                  "OPEN": null,
+                  "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                  "T-10": null,
+                  "T-30": null,
+                  "T-90": null
+                },
+                "market_path_status": "MARKET_PATH_PARTIAL",
+                "market_type": "SPREAD",
+                "model_market_gap_points": 4.810424148780124,
+                "ot_rule": "INCLUDING_OT",
+                "p_loss": 0.36092037492338697,
+                "p_push": 0.0,
+                "p_win": 0.6390796250766131,
+                "pricing_decomposition": {
+                  "adjustment_layer": {
+                    "adjustment_applied": false,
+                    "layers": [
+                      {
+                        "adjustment_applied": false,
+                        "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                        "reason": "DATA_UNAVAILABLE",
+                        "status": "UNKNOWN",
+                        "value_points": null
+                      },
+                      {
+                        "adjustment_applied": false,
+                        "layer": "ROTATION_ADJUSTMENT",
+                        "reason": "DATA_UNAVAILABLE",
+                        "status": "UNKNOWN",
+                        "value_points": null
+                      },
+                      {
+                        "adjustment_applied": false,
+                        "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                        "reason": "DATA_UNAVAILABLE",
+                        "status": "UNKNOWN",
+                        "value_points": null
+                      }
+                    ],
+                    "total_adjustment_points": 0,
+                    "unknown_layers": [
+                      "PLAYER_AVAILABILITY_ADJUSTMENT",
+                      "ROTATION_ADJUSTMENT",
+                      "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                    ]
+                  },
+                  "after_context_adjustment_margin": -6.689575851219876,
+                  "after_deep_spread_calibration_margin": null,
+                  "after_mean_calibration_margin": null,
+                  "base_fair_spread": -6.689575851219876,
+                  "base_residual_scale": 13,
+                  "betting_fair_spread": -6.689575851219876,
+                  "break_even_win_probability": 0.5235602094240838,
+                  "calibrated_cover_probability": null,
+                  "calibrated_fair_spread": null,
+                  "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                  "conditional_break_even_probability": 0.5235602094240838,
+                  "context_uncertainty_multiplier": 1.1,
+                  "deep_spread_residual_multiplier": null,
+                  "expected_value": 0.22064208389633105,
+                  "fair_center_interval_80": [
+                    -8.870963412541428,
+                    -4.508188289898324
+                  ],
+                  "fair_center_interval_95": [
+                    -10.02572023390574,
+                    -3.3534314685340116
+                  ],
+                  "fair_center_standard_error": 1.7021457582899242,
+                  "final_cover_probability": 0.6390796250766131,
+                  "final_spread_residual_scale": 14.3,
+                  "game_outcome_prediction_interval_80": [
+                    -24.023137770109408,
+                    10.643986067669658
+                  ],
+                  "game_outcome_prediction_interval_95": [
+                    -35.4912808521112,
+                    22.11212914967144
+                  ],
+                  "injury_uncertainty_multiplier": 1.1,
+                  "league_residual_multiplier": 1.0,
+                  "line_edge_points": 4.810424148780124,
+                  "market_spread": 11.5,
+                  "model_market_gap": -18.189575851219878,
+                  "model_version": "score-ridge-production-2.4.0",
+                  "p_loss": 0.36092037492338697,
+                  "p_push": 0.0,
+                  "p_win": 0.6390796250766131,
+                  "probability_edge": 0.11551941565252932,
+                  "raw_cover_probability": 0.6390796250766131,
+                  "raw_expected_away_score": 117.69306408976203,
+                  "raw_expected_home_score": 111.00348823854216,
+                  "raw_fair_spread": -6.689575851219876,
+                  "raw_independent_margin": -6.689575851219876,
+                  "raw_team1_line_gap": 4.810424148780124,
+                  "raw_team_strength_away": 0.2292834036482003,
+                  "raw_team_strength_home": -6.4602924475716765,
+                  "residual_oos_N": 0,
+                  "residual_source": "TIER_PRIOR",
+                  "rotation_uncertainty_multiplier": 1.1,
+                  "season_regime_multiplier": 1.0,
+                  "selected_side": "TEAM1",
+                  "selected_side_line_edge_points": 4.810424148780124,
+                  "spread_data_quality": "DATA_QUALITY_C",
+                  "student_t_df": 7,
+                  "student_t_scale": 10.987005311470716,
+                  "tier_residual_multiplier": 1.0
+                },
+                "probability_edge": 0.11551941565252932,
+                "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                "probability_sum": 1.0,
+                "quote_id": "b1b19116388fb8d58e34345e",
+                "raw_team1_line_gap": 4.810424148780124,
+                "research_edge_pass": true,
+                "residual_N": null,
+                "residual_scale": 14.3,
+                "residual_source": "TIER_PRIOR",
+                "selected_side_line_edge_points": 4.810424148780124,
+                "selection": "TEAM1"
+              },
+              "shadow_action": "SHADOW_BET",
+              "triggered": true,
+              "uncertainty_flags": []
+            },
+            "TOTAL": {
+              "archive_type": "FORWARD_NATIVE",
+              "asof": "2026-12-31T20:04:27.938081+00:00",
+              "automated_execution_allowed": false,
+              "blockers": [],
+              "candidates": [
+                {
+                  "bookmaker": "12",
+                  "market_integrity": null,
+                  "market_type": "TOTAL",
+                  "quote_id": "05a9820943ad2e1f61333f3e",
+                  "quote_state": {
+                    "age_seconds": 0.216487,
+                    "fresh_observation": true,
+                    "freshness_basis": "VERIFIED_CURRENT_BOARD_CAPTURE",
+                    "last_change_age_seconds": 54243.938081,
+                    "paper_quote_eligible": true,
+                    "raw_observation": true,
+                    "reasons": [],
+                    "ttl_seconds": 3600,
+                    "warnings": [
+                      "QUOTE_LAST_CHANGE_OLD"
+                    ]
+                  }
+                }
+              ],
+              "comparison_ready": true,
+              "comparison_rows": [
+                {
+                  "adverse_ev": 0.040967299772534216,
+                  "bookmaker": "12",
+                  "break_even_win_probability": 0.5263157894736842,
+                  "calibrated_probability": null,
+                  "conditional_break_even_probability": 0.5263157894736842,
+                  "conditional_edge": 0.021561736722386482,
+                  "conditional_model_win_probability": 0.6117534740136279,
+                  "decimal_odds": 1.9,
+                  "df": 7,
+                  "direction_robust_80": null,
+                  "edge_gate": {
+                    "conditional_edge": 0.021561736722386482,
+                    "conditional_edge_pass": false,
+                    "conservative_ev": 0.040967299772534216,
+                    "conservative_ev_pass": true,
+                    "formal_edge_pass": false,
+                    "minimum_conditional_edge": 0.025,
+                    "minimum_conservative_ev": 0.025
+                  },
+                  "ev": 0.16233160062589286,
+                  "information_risk": "LOW",
+                  "line": 223.5,
+                  "line_edge_points": 5.196552328304193,
+                  "market_convergence_divergence": "UNCONFIRMED",
+                  "market_disagreement_percentile": null,
+                  "market_path": {
+                    "CLOSE": null,
+                    "FIRST_SEEN": null,
+                    "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                    "OPEN": null,
+                    "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                    "T-10": null,
+                    "T-30": null,
+                    "T-90": null
+                  },
+                  "market_path_status": "MARKET_PATH_PARTIAL",
+                  "market_type": "TOTAL",
+                  "model_market_gap_points": 5.196552328304193,
+                  "ot_rule": "INCLUDING_OT",
+                  "p_loss": 0.38824652598637216,
+                  "p_push": 0.0,
+                  "p_win": 0.6117534740136279,
+                  "probability_edge": 0.08543768453994371,
+                  "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                  "probability_sum": 1.0,
+                  "quote_id": "05a9820943ad2e1f61333f3e",
+                  "raw_team1_line_gap": null,
+                  "research_edge_pass": false,
+                  "residual_N": null,
+                  "residual_scale": 20.83725,
+                  "residual_source": "TIER_PRIOR",
+                  "selected_side_line_edge_points": 5.196552328304193,
+                  "selection": "OVER"
+                },
+                {
+                  "adverse_ev": -0.3770314296944574,
+                  "bookmaker": "12",
+                  "break_even_win_probability": 0.5263157894736842,
+                  "calibrated_probability": null,
+                  "conditional_break_even_probability": 0.5263157894736842,
+                  "conditional_edge": -0.19843759457603016,
+                  "conditional_model_win_probability": 0.38824652598637216,
+                  "decimal_odds": 1.9,
+                  "df": 7,
+                  "direction_robust_80": null,
+                  "edge_gate": {
+                    "conditional_edge": -0.19843759457603016,
+                    "conditional_edge_pass": false,
+                    "conservative_ev": -0.3770314296944574,
+                    "conservative_ev_pass": false,
+                    "formal_edge_pass": false,
+                    "minimum_conditional_edge": 0.025,
+                    "minimum_conservative_ev": 0.025
+                  },
+                  "ev": -0.262331600625893,
+                  "information_risk": "LOW",
+                  "line": 223.5,
+                  "line_edge_points": -5.196552328304193,
+                  "market_convergence_divergence": "UNCONFIRMED",
+                  "market_disagreement_percentile": null,
+                  "market_path": {
+                    "CLOSE": null,
+                    "FIRST_SEEN": null,
+                    "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                    "OPEN": null,
+                    "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                    "T-10": null,
+                    "T-30": null,
+                    "T-90": null
+                  },
+                  "market_path_status": "MARKET_PATH_PARTIAL",
+                  "market_type": "TOTAL",
+                  "model_market_gap_points": -5.196552328304193,
+                  "ot_rule": "INCLUDING_OT",
+                  "p_loss": 0.6117534740136279,
+                  "p_push": 0.0,
+                  "p_win": 0.38824652598637216,
+                  "probability_edge": -0.13806926348731202,
+                  "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                  "probability_sum": 1.0,
+                  "quote_id": "05a9820943ad2e1f61333f3e",
+                  "raw_team1_line_gap": null,
+                  "research_edge_pass": false,
+                  "residual_N": null,
+                  "residual_scale": 20.83725,
+                  "residual_source": "TIER_PRIOR",
+                  "selected_side_line_edge_points": -5.196552328304193,
+                  "selection": "UNDER"
+                }
+              ],
+              "display_action": "不可投",
+              "ev": 0.16233160062589286,
+              "event_id": "7m:1357282",
+              "execution_mode": "MANUAL_LIVE",
+              "kelly_usable": false,
+              "manual_execution_state": "NOT_ELIGIBLE",
+              "manual_order_required": true,
+              "market_integrity": {},
+              "model_state": "LEAN",
+              "real_bet_flag": false,
+              "real_execution_allowed": false,
+              "real_stake": 0,
+              "selected": {
+                "adverse_ev": 0.040967299772534216,
+                "bookmaker": "12",
+                "break_even_win_probability": 0.5263157894736842,
+                "calibrated_probability": null,
+                "conditional_break_even_probability": 0.5263157894736842,
+                "conditional_edge": 0.021561736722386482,
+                "conditional_model_win_probability": 0.6117534740136279,
+                "decimal_odds": 1.9,
+                "df": 7,
+                "direction_robust_80": null,
+                "edge_gate": {
+                  "conditional_edge": 0.021561736722386482,
+                  "conditional_edge_pass": false,
+                  "conservative_ev": 0.040967299772534216,
+                  "conservative_ev_pass": true,
+                  "formal_edge_pass": false,
+                  "minimum_conditional_edge": 0.025,
+                  "minimum_conservative_ev": 0.025
+                },
+                "ev": 0.16233160062589286,
+                "information_risk": "LOW",
+                "line": 223.5,
+                "line_edge_points": 5.196552328304193,
+                "market_convergence_divergence": "UNCONFIRMED",
+                "market_disagreement_percentile": null,
+                "market_path": {
+                  "CLOSE": null,
+                  "FIRST_SEEN": null,
+                  "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                  "OPEN": null,
+                  "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                  "T-10": null,
+                  "T-30": null,
+                  "T-90": null
+                },
+                "market_path_status": "MARKET_PATH_PARTIAL",
+                "market_type": "TOTAL",
+                "model_market_gap_points": 5.196552328304193,
+                "ot_rule": "INCLUDING_OT",
+                "p_loss": 0.38824652598637216,
+                "p_push": 0.0,
+                "p_win": 0.6117534740136279,
+                "probability_edge": 0.08543768453994371,
+                "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                "probability_sum": 1.0,
+                "quote_id": "05a9820943ad2e1f61333f3e",
+                "raw_team1_line_gap": null,
+                "research_edge_pass": false,
+                "residual_N": null,
+                "residual_scale": 20.83725,
+                "residual_source": "TIER_PRIOR",
+                "selected_side_line_edge_points": 5.196552328304193,
+                "selection": "OVER"
+              },
+              "shadow_action": "PASS",
+              "triggered": false,
+              "uncertainty_flags": [
+                "INJURY_UNKNOWN",
+                "ROTATION_UNKNOWN",
+                "LATE_FOUL_ENVIRONMENT_UNKNOWN"
+              ]
+            }
+          },
+          "market_integrity": {},
+          "market_revalidation": {
+            "blockers": [],
+            "checked_at": "2026-12-31T20:04:27.938081+00:00",
+            "comparison_ready": true,
+            "current_selected": {
+              "adverse_ev": 0.10497132126313419,
+              "bookmaker": "12",
+              "break_even_win_probability": 0.5235602094240838,
+              "calibrated_probability": null,
+              "conditional_break_even_probability": 0.5235602094240838,
+              "conditional_edge": 0.05495880694404931,
+              "conditional_model_win_probability": 0.6390796250766131,
+              "decimal_odds": 1.9100000000000001,
+              "df": 7,
+              "direction_robust_80": true,
+              "edge_gate": {
+                "conditional_edge": 0.05495880694404931,
+                "conditional_edge_pass": true,
+                "conservative_ev": 0.10497132126313419,
+                "conservative_ev_pass": true,
+                "formal_edge_pass": true,
+                "minimum_conditional_edge": 0.025,
+                "minimum_conservative_ev": 0.025
+              },
+              "ev": 0.22064208389633105,
+              "information_risk": "LOW",
+              "line": 11.5,
+              "line_edge_points": 4.810424148780124,
+              "market_convergence_divergence": "UNCONFIRMED",
+              "market_disagreement_percentile": null,
+              "market_path": {
+                "CLOSE": null,
+                "FIRST_SEEN": null,
+                "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                "OPEN": null,
+                "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                "T-10": null,
+                "T-30": null,
+                "T-90": null
+              },
+              "market_path_status": "MARKET_PATH_PARTIAL",
+              "market_type": "SPREAD",
+              "model_market_gap_points": 4.810424148780124,
+              "ot_rule": "INCLUDING_OT",
+              "p_loss": 0.36092037492338697,
+              "p_push": 0.0,
+              "p_win": 0.6390796250766131,
+              "pricing_decomposition": {
+                "adjustment_layer": {
+                  "adjustment_applied": false,
+                  "layers": [
+                    {
+                      "adjustment_applied": false,
+                      "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "ROTATION_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    },
+                    {
+                      "adjustment_applied": false,
+                      "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                      "reason": "DATA_UNAVAILABLE",
+                      "status": "UNKNOWN",
+                      "value_points": null
+                    }
+                  ],
+                  "total_adjustment_points": 0,
+                  "unknown_layers": [
+                    "PLAYER_AVAILABILITY_ADJUSTMENT",
+                    "ROTATION_ADJUSTMENT",
+                    "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                  ]
+                },
+                "after_context_adjustment_margin": -6.689575851219876,
+                "after_deep_spread_calibration_margin": null,
+                "after_mean_calibration_margin": null,
+                "base_fair_spread": -6.689575851219876,
+                "base_residual_scale": 13,
+                "betting_fair_spread": -6.689575851219876,
+                "break_even_win_probability": 0.5235602094240838,
+                "calibrated_cover_probability": null,
+                "calibrated_fair_spread": null,
+                "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                "conditional_break_even_probability": 0.5235602094240838,
+                "context_uncertainty_multiplier": 1.1,
+                "deep_spread_residual_multiplier": null,
+                "expected_value": 0.22064208389633105,
+                "fair_center_interval_80": [
+                  -8.870963412541428,
+                  -4.508188289898324
+                ],
+                "fair_center_interval_95": [
+                  -10.02572023390574,
+                  -3.3534314685340116
+                ],
+                "fair_center_standard_error": 1.7021457582899242,
+                "final_cover_probability": 0.6390796250766131,
+                "final_spread_residual_scale": 14.3,
+                "game_outcome_prediction_interval_80": [
+                  -24.023137770109408,
+                  10.643986067669658
+                ],
+                "game_outcome_prediction_interval_95": [
+                  -35.4912808521112,
+                  22.11212914967144
+                ],
+                "injury_uncertainty_multiplier": 1.1,
+                "league_residual_multiplier": 1.0,
+                "line_edge_points": 4.810424148780124,
+                "market_spread": 11.5,
+                "model_market_gap": -18.189575851219878,
+                "model_version": "score-ridge-production-2.4.0",
+                "p_loss": 0.36092037492338697,
+                "p_push": 0.0,
+                "p_win": 0.6390796250766131,
+                "probability_edge": 0.11551941565252932,
+                "raw_cover_probability": 0.6390796250766131,
+                "raw_expected_away_score": 117.69306408976203,
+                "raw_expected_home_score": 111.00348823854216,
+                "raw_fair_spread": -6.689575851219876,
+                "raw_independent_margin": -6.689575851219876,
+                "raw_team1_line_gap": 4.810424148780124,
+                "raw_team_strength_away": 0.2292834036482003,
+                "raw_team_strength_home": -6.4602924475716765,
+                "residual_oos_N": 0,
+                "residual_source": "TIER_PRIOR",
+                "rotation_uncertainty_multiplier": 1.1,
+                "season_regime_multiplier": 1.0,
+                "selected_side": "TEAM1",
+                "selected_side_line_edge_points": 4.810424148780124,
+                "spread_data_quality": "DATA_QUALITY_C",
+                "student_t_df": 7,
+                "student_t_scale": 10.987005311470716,
+                "tier_residual_multiplier": 1.0
+              },
+              "probability_edge": 0.11551941565252932,
+              "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+              "probability_sum": 1.0,
+              "quote_id": "b1b19116388fb8d58e34345e",
+              "raw_team1_line_gap": 4.810424148780124,
+              "research_edge_pass": true,
+              "residual_N": null,
+              "residual_scale": 14.3,
+              "residual_source": "TIER_PRIOR",
+              "selected_side_line_edge_points": 4.810424148780124,
+              "selection": "TEAM1"
+            },
+            "display": "按本轮新鲜同规则盘口，仍符合纸面条件",
+            "event_id": "7m:1357282",
+            "original_selection": null,
+            "real_execution_allowed": false,
+            "status": "STILL_QUALIFIES"
+          },
+          "market_revalidation_by_market": {
+            "SPREAD": {
+              "blockers": [],
+              "checked_at": "2026-12-31T20:04:27.938081+00:00",
+              "comparison_ready": true,
+              "current_selected": {
+                "adverse_ev": 0.10497132126313419,
+                "bookmaker": "12",
+                "break_even_win_probability": 0.5235602094240838,
+                "calibrated_probability": null,
+                "conditional_break_even_probability": 0.5235602094240838,
+                "conditional_edge": 0.05495880694404931,
+                "conditional_model_win_probability": 0.6390796250766131,
+                "decimal_odds": 1.9100000000000001,
+                "df": 7,
+                "direction_robust_80": true,
+                "edge_gate": {
+                  "conditional_edge": 0.05495880694404931,
+                  "conditional_edge_pass": true,
+                  "conservative_ev": 0.10497132126313419,
+                  "conservative_ev_pass": true,
+                  "formal_edge_pass": true,
+                  "minimum_conditional_edge": 0.025,
+                  "minimum_conservative_ev": 0.025
+                },
+                "ev": 0.22064208389633105,
+                "information_risk": "LOW",
+                "line": 11.5,
+                "line_edge_points": 4.810424148780124,
+                "market_convergence_divergence": "UNCONFIRMED",
+                "market_disagreement_percentile": null,
+                "market_path": {
+                  "CLOSE": null,
+                  "FIRST_SEEN": null,
+                  "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                  "OPEN": null,
+                  "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                  "T-10": null,
+                  "T-30": null,
+                  "T-90": null
+                },
+                "market_path_status": "MARKET_PATH_PARTIAL",
+                "market_type": "SPREAD",
+                "model_market_gap_points": 4.810424148780124,
+                "ot_rule": "INCLUDING_OT",
+                "p_loss": 0.36092037492338697,
+                "p_push": 0.0,
+                "p_win": 0.6390796250766131,
+                "pricing_decomposition": {
+                  "adjustment_layer": {
+                    "adjustment_applied": false,
+                    "layers": [
+                      {
+                        "adjustment_applied": false,
+                        "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                        "reason": "DATA_UNAVAILABLE",
+                        "status": "UNKNOWN",
+                        "value_points": null
+                      },
+                      {
+                        "adjustment_applied": false,
+                        "layer": "ROTATION_ADJUSTMENT",
+                        "reason": "DATA_UNAVAILABLE",
+                        "status": "UNKNOWN",
+                        "value_points": null
+                      },
+                      {
+                        "adjustment_applied": false,
+                        "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                        "reason": "DATA_UNAVAILABLE",
+                        "status": "UNKNOWN",
+                        "value_points": null
+                      }
+                    ],
+                    "total_adjustment_points": 0,
+                    "unknown_layers": [
+                      "PLAYER_AVAILABILITY_ADJUSTMENT",
+                      "ROTATION_ADJUSTMENT",
+                      "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                    ]
+                  },
+                  "after_context_adjustment_margin": -6.689575851219876,
+                  "after_deep_spread_calibration_margin": null,
+                  "after_mean_calibration_margin": null,
+                  "base_fair_spread": -6.689575851219876,
+                  "base_residual_scale": 13,
+                  "betting_fair_spread": -6.689575851219876,
+                  "break_even_win_probability": 0.5235602094240838,
+                  "calibrated_cover_probability": null,
+                  "calibrated_fair_spread": null,
+                  "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+                  "conditional_break_even_probability": 0.5235602094240838,
+                  "context_uncertainty_multiplier": 1.1,
+                  "deep_spread_residual_multiplier": null,
+                  "expected_value": 0.22064208389633105,
+                  "fair_center_interval_80": [
+                    -8.870963412541428,
+                    -4.508188289898324
+                  ],
+                  "fair_center_interval_95": [
+                    -10.02572023390574,
+                    -3.3534314685340116
+                  ],
+                  "fair_center_standard_error": 1.7021457582899242,
+                  "final_cover_probability": 0.6390796250766131,
+                  "final_spread_residual_scale": 14.3,
+                  "game_outcome_prediction_interval_80": [
+                    -24.023137770109408,
+                    10.643986067669658
+                  ],
+                  "game_outcome_prediction_interval_95": [
+                    -35.4912808521112,
+                    22.11212914967144
+                  ],
+                  "injury_uncertainty_multiplier": 1.1,
+                  "league_residual_multiplier": 1.0,
+                  "line_edge_points": 4.810424148780124,
+                  "market_spread": 11.5,
+                  "model_market_gap": -18.189575851219878,
+                  "model_version": "score-ridge-production-2.4.0",
+                  "p_loss": 0.36092037492338697,
+                  "p_push": 0.0,
+                  "p_win": 0.6390796250766131,
+                  "probability_edge": 0.11551941565252932,
+                  "raw_cover_probability": 0.6390796250766131,
+                  "raw_expected_away_score": 117.69306408976203,
+                  "raw_expected_home_score": 111.00348823854216,
+                  "raw_fair_spread": -6.689575851219876,
+                  "raw_independent_margin": -6.689575851219876,
+                  "raw_team1_line_gap": 4.810424148780124,
+                  "raw_team_strength_away": 0.2292834036482003,
+                  "raw_team_strength_home": -6.4602924475716765,
+                  "residual_oos_N": 0,
+                  "residual_source": "TIER_PRIOR",
+                  "rotation_uncertainty_multiplier": 1.1,
+                  "season_regime_multiplier": 1.0,
+                  "selected_side": "TEAM1",
+                  "selected_side_line_edge_points": 4.810424148780124,
+                  "spread_data_quality": "DATA_QUALITY_C",
+                  "student_t_df": 7,
+                  "student_t_scale": 10.987005311470716,
+                  "tier_residual_multiplier": 1.0
+                },
+                "probability_edge": 0.11551941565252932,
+                "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                "probability_sum": 1.0,
+                "quote_id": "b1b19116388fb8d58e34345e",
+                "raw_team1_line_gap": 4.810424148780124,
+                "research_edge_pass": true,
+                "residual_N": null,
+                "residual_scale": 14.3,
+                "residual_source": "TIER_PRIOR",
+                "selected_side_line_edge_points": 4.810424148780124,
+                "selection": "TEAM1"
+              },
+              "display": "按本轮新鲜同规则盘口，仍符合纸面条件",
+              "event_id": "7m:1357282",
+              "original_selection": null,
+              "real_execution_allowed": false,
+              "status": "STILL_QUALIFIES"
+            },
+            "TOTAL": {
+              "blockers": [],
+              "checked_at": "2026-12-31T20:04:27.938081+00:00",
+              "comparison_ready": true,
+              "current_selected": {
+                "adverse_ev": 0.040967299772534216,
+                "bookmaker": "12",
+                "break_even_win_probability": 0.5263157894736842,
+                "calibrated_probability": null,
+                "conditional_break_even_probability": 0.5263157894736842,
+                "conditional_edge": 0.021561736722386482,
+                "conditional_model_win_probability": 0.6117534740136279,
+                "decimal_odds": 1.9,
+                "df": 7,
+                "direction_robust_80": null,
+                "edge_gate": {
+                  "conditional_edge": 0.021561736722386482,
+                  "conditional_edge_pass": false,
+                  "conservative_ev": 0.040967299772534216,
+                  "conservative_ev_pass": true,
+                  "formal_edge_pass": false,
+                  "minimum_conditional_edge": 0.025,
+                  "minimum_conservative_ev": 0.025
+                },
+                "ev": 0.16233160062589286,
+                "information_risk": "LOW",
+                "line": 223.5,
+                "line_edge_points": 5.196552328304193,
+                "market_convergence_divergence": "UNCONFIRMED",
+                "market_disagreement_percentile": null,
+                "market_path": {
+                  "CLOSE": null,
+                  "FIRST_SEEN": null,
+                  "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+                  "OPEN": null,
+                  "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+                  "T-10": null,
+                  "T-30": null,
+                  "T-90": null
+                },
+                "market_path_status": "MARKET_PATH_PARTIAL",
+                "market_type": "TOTAL",
+                "model_market_gap_points": 5.196552328304193,
+                "ot_rule": "INCLUDING_OT",
+                "p_loss": 0.38824652598637216,
+                "p_push": 0.0,
+                "p_win": 0.6117534740136279,
+                "probability_edge": 0.08543768453994371,
+                "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+                "probability_sum": 1.0,
+                "quote_id": "05a9820943ad2e1f61333f3e",
+                "raw_team1_line_gap": null,
+                "research_edge_pass": false,
+                "residual_N": null,
+                "residual_scale": 20.83725,
+                "residual_source": "TIER_PRIOR",
+                "selected_side_line_edge_points": 5.196552328304193,
+                "selection": "OVER"
+              },
+              "display": "本轮已重新比较，但未通过纸面条件",
+              "event_id": "7m:1357282",
+              "original_selection": null,
+              "real_execution_allowed": false,
+              "status": "NO_LONGER_QUALIFIES"
+            }
+          },
+          "market_types_triggered": [
+            "SPREAD"
+          ],
+          "market_types_with_comparison": [
+            "SPREAD",
+            "TOTAL"
+          ],
+          "model_state": "EDGE",
+          "prediction_id": "59ff1a8b30530f18cf2cc5ded81f",
+          "pregame_evidence_bundle": {
+            "DATA_QUALITY": {
+              "market_inputs_used_in_fair_price": false,
+              "market_loaded_after_fair_freeze": true
+            },
+            "MARKET": {
+              "market_contract": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": {
+                  "both_side_odds": true,
+                  "direction_verified": true,
+                  "ot_rule": "INCLUDING_OT",
+                  "period": "FULL_GAME"
+                }
+              },
+              "market_timestamp": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": "2026-12-31T05:00:24+00:00"
+              },
+              "over_odds": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": 1.9
+              },
+              "provider": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": "12"
+              },
+              "spread": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": 11.5
+              },
+              "spread_odds": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": [
+                  1.9100000000000001,
+                  1.9100000000000001
+                ]
+              },
+              "total": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": 223.5
+              },
+              "under_odds": {
+                "cutoff_valid": true,
+                "quality": "VERIFIED_MARKET_CONTRACT",
+                "raw_ref": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+                "source": "7M",
+                "source_timestamp": "2026-12-31T05:00:24+00:00",
+                "value": 1.9
+              }
+            }
+          },
+          "price_blind_input_fingerprint": "aa517738b19c359a984e504b9dbb1e5d7f9a603c6c612939df1a9ed02e02004d",
+          "real_bet_flag": false,
+          "real_execution_allowed": true,
+          "real_stake": 0,
+          "selected": {
+            "adverse_ev": 0.10497132126313419,
+            "bookmaker": "12",
+            "break_even_win_probability": 0.5235602094240838,
+            "calibrated_probability": null,
+            "conditional_break_even_probability": 0.5235602094240838,
+            "conditional_edge": 0.05495880694404931,
+            "conditional_model_win_probability": 0.6390796250766131,
+            "decimal_odds": 1.9100000000000001,
+            "df": 7,
+            "direction_robust_80": true,
+            "edge_gate": {
+              "conditional_edge": 0.05495880694404931,
+              "conditional_edge_pass": true,
+              "conservative_ev": 0.10497132126313419,
+              "conservative_ev_pass": true,
+              "formal_edge_pass": true,
+              "minimum_conditional_edge": 0.025,
+              "minimum_conservative_ev": 0.025
+            },
+            "ev": 0.22064208389633105,
+            "information_risk": "LOW",
+            "line": 11.5,
+            "line_edge_points": 4.810424148780124,
+            "market_convergence_divergence": "UNCONFIRMED",
+            "market_disagreement_percentile": null,
+            "market_path": {
+              "CLOSE": null,
+              "FIRST_SEEN": null,
+              "LAST_PREMATCH": "2026-12-31T05:00:24+00:00",
+              "OPEN": null,
+              "SIGNAL": "2026-12-31T20:04:27.938081+00:00",
+              "T-10": null,
+              "T-30": null,
+              "T-90": null
+            },
+            "market_path_status": "MARKET_PATH_PARTIAL",
+            "market_type": "SPREAD",
+            "model_market_gap_points": 4.810424148780124,
+            "ot_rule": "INCLUDING_OT",
+            "p_loss": 0.36092037492338697,
+            "p_push": 0.0,
+            "p_win": 0.6390796250766131,
+            "pricing_decomposition": {
+              "adjustment_layer": {
+                "adjustment_applied": false,
+                "layers": [
+                  {
+                    "adjustment_applied": false,
+                    "layer": "PLAYER_AVAILABILITY_ADJUSTMENT",
+                    "reason": "DATA_UNAVAILABLE",
+                    "status": "UNKNOWN",
+                    "value_points": null
+                  },
+                  {
+                    "adjustment_applied": false,
+                    "layer": "ROTATION_ADJUSTMENT",
+                    "reason": "DATA_UNAVAILABLE",
+                    "status": "UNKNOWN",
+                    "value_points": null
+                  },
+                  {
+                    "adjustment_applied": false,
+                    "layer": "CURRENT_TEAM_STRENGTH_ADJUSTMENT",
+                    "reason": "DATA_UNAVAILABLE",
+                    "status": "UNKNOWN",
+                    "value_points": null
+                  }
+                ],
+                "total_adjustment_points": 0,
+                "unknown_layers": [
+                  "PLAYER_AVAILABILITY_ADJUSTMENT",
+                  "ROTATION_ADJUSTMENT",
+                  "CURRENT_TEAM_STRENGTH_ADJUSTMENT"
+                ]
+              },
+              "after_context_adjustment_margin": -6.689575851219876,
+              "after_deep_spread_calibration_margin": null,
+              "after_mean_calibration_margin": null,
+              "base_fair_spread": -6.689575851219876,
+              "base_residual_scale": 13,
+              "betting_fair_spread": -6.689575851219876,
+              "break_even_win_probability": 0.5235602094240838,
+              "calibrated_cover_probability": null,
+              "calibrated_fair_spread": null,
+              "calibration_status": "NOT_IMPLEMENTED_IN_PRODUCTION; NULLS_ARE_INTENTIONAL",
+              "conditional_break_even_probability": 0.5235602094240838,
+              "context_uncertainty_multiplier": 1.1,
+              "deep_spread_residual_multiplier": null,
+              "expected_value": 0.22064208389633105,
+              "fair_center_interval_80": [
+                -8.870963412541428,
+                -4.508188289898324
+              ],
+              "fair_center_interval_95": [
+                -10.02572023390574,
+                -3.3534314685340116
+              ],
+              "fair_center_standard_error": 1.7021457582899242,
+              "final_cover_probability": 0.6390796250766131,
+              "final_spread_residual_scale": 14.3,
+              "game_outcome_prediction_interval_80": [
+                -24.023137770109408,
+                10.643986067669658
+              ],
+              "game_outcome_prediction_interval_95": [
+                -35.4912808521112,
+                22.11212914967144
+              ],
+              "injury_uncertainty_multiplier": 1.1,
+              "league_residual_multiplier": 1.0,
+              "line_edge_points": 4.810424148780124,
+              "market_spread": 11.5,
+              "model_market_gap": -18.189575851219878,
+              "model_version": "score-ridge-production-2.4.0",
+              "p_loss": 0.36092037492338697,
+              "p_push": 0.0,
+              "p_win": 0.6390796250766131,
+              "probability_edge": 0.11551941565252932,
+              "raw_cover_probability": 0.6390796250766131,
+              "raw_expected_away_score": 117.69306408976203,
+              "raw_expected_home_score": 111.00348823854216,
+              "raw_fair_spread": -6.689575851219876,
+              "raw_independent_margin": -6.689575851219876,
+              "raw_team1_line_gap": 4.810424148780124,
+              "raw_team_strength_away": 0.2292834036482003,
+              "raw_team_strength_home": -6.4602924475716765,
+              "residual_oos_N": 0,
+              "residual_source": "TIER_PRIOR",
+              "rotation_uncertainty_multiplier": 1.1,
+              "season_regime_multiplier": 1.0,
+              "selected_side": "TEAM1",
+              "selected_side_line_edge_points": 4.810424148780124,
+              "spread_data_quality": "DATA_QUALITY_C",
+              "student_t_df": 7,
+              "student_t_scale": 10.987005311470716,
+              "tier_residual_multiplier": 1.0
+            },
+            "probability_edge": 0.11551941565252932,
+            "probability_source": "MODEL_RESIDUAL_STUDENT_T",
+            "probability_sum": 1.0,
+            "quote_id": "b1b19116388fb8d58e34345e",
+            "raw_team1_line_gap": 4.810424148780124,
+            "research_edge_pass": true,
+            "residual_N": null,
+            "residual_scale": 14.3,
+            "residual_source": "TIER_PRIOR",
+            "selected_side_line_edge_points": 4.810424148780124,
+            "selection": "TEAM1"
+          },
+          "shadow_action": "SHADOW_BET",
+          "signal_layer": {
+            "classification": "VALID_PRETIP_DIRECTION",
+            "first_write": true,
+            "market_type": "SPREAD",
+            "markets": {
+              "SPREAD": {
+                "blockers": [],
+                "comparison_ready": true,
+                "market_type": "SPREAD",
+                "model_state": "EDGE",
+                "selection": "TEAM1",
+                "triggered": true
+              },
+              "TOTAL": {
+                "blockers": [],
+                "comparison_ready": true,
+                "market_type": "TOTAL",
+                "model_state": "LEAN",
+                "selection": "OVER",
+                "triggered": false
+              }
+            },
+            "pre_tip": true,
+            "selection": "TEAM1"
+          },
+          "titan_market_decisions": {
+            "SPREAD": {
+              "champion_eligible": false,
+              "comparison_ready": false,
+              "comparison_rows": [],
+              "edge": false,
+              "fair_line": null,
+              "hard_blockers": [
+                "NO_INDEPENDENT_FAIR_PRICE"
+              ],
+              "market_type": "SPREAD",
+              "model_name": "TITAN_TECHNICAL_CHALLENGER",
+              "qualified_eligible": false,
+              "real_execution_allowed": false,
+              "selected": null,
+              "soft_missing": [
+                "MODEL_NOT_YET_CHAMPION_VALIDATED"
+              ],
+              "status": "UNAVAILABLE",
+              "strategy_return_eligible": false,
+              "triggered": false
+            },
+            "TOTAL": {
+              "champion_eligible": false,
+              "comparison_ready": false,
+              "comparison_rows": [],
+              "edge": false,
+              "fair_line": null,
+              "hard_blockers": [
+                "NO_INDEPENDENT_FAIR_PRICE"
+              ],
+              "market_type": "TOTAL",
+              "model_name": "TITAN_TECHNICAL_CHALLENGER",
+              "qualified_eligible": false,
+              "real_execution_allowed": false,
+              "selected": null,
+              "soft_missing": [
+                "MODEL_NOT_YET_CHAMPION_VALIDATED"
+              ],
+              "status": "UNAVAILABLE",
+              "strategy_return_eligible": false,
+              "triggered": false
+            }
+          },
+          "titan_provisional_counted": false,
+          "titan_provisional_status": "UNAVAILABLE",
+          "triggered": true,
+          "uncertainty_flags": []
+        },
+        "market": {
+          "quote_states": [
+            {
+              "age_seconds": 0.216487,
+              "fresh_observation": true,
+              "freshness_basis": "VERIFIED_CURRENT_BOARD_CAPTURE",
+              "last_change_age_seconds": 54243.938081,
+              "paper_quote_eligible": true,
+              "raw_observation": true,
+              "reasons": [],
+              "ttl_seconds": 3600,
+              "warnings": [
+                "QUOTE_LAST_CHANGE_OLD"
+              ]
+            },
+            {
+              "age_seconds": 0.216487,
+              "fresh_observation": true,
+              "freshness_basis": "VERIFIED_CURRENT_BOARD_CAPTURE",
+              "last_change_age_seconds": 54243.938081,
+              "paper_quote_eligible": true,
+              "raw_observation": true,
+              "reasons": [],
+              "ttl_seconds": 3600,
+              "warnings": [
+                "QUOTE_LAST_CHANGE_OLD"
+              ]
+            }
+          ],
+          "quotes": [
+            {
+              "bookmaker": "12",
+              "bookmaker_id": "7m-company:3",
+              "company_namespace": "3",
+              "comparison_scope": "PAPER_RESEARCH_ONLY",
+              "current_board_contract_verified": true,
+              "decimal_prices": [
+                1.9100000000000001,
+                1.9100000000000001
+              ],
+              "direction_verified": true,
+              "event_id": "7m:1357282",
+              "execution_verified": false,
+              "feed_provider": "7M",
+              "line_team1": 11.5,
+              "main_or_alt": "MAIN",
+              "market_type": "SPREAD",
+              "observed_at": "2026-12-31T20:04:27.721594+00:00",
+              "ot_contract_status": "SOURCE_CONFIRMED_INCLUDING_OT",
+              "ot_rule": "INCLUDING_OT",
+              "parse_status": "PARSED_AND_NORMALIZED",
+              "period": "FULL_GAME",
+              "price_format": "HK",
+              "price_format_verified": true,
+              "quote_id": "b1b19116388fb8d58e34345e",
+              "raw_line": 11.5,
+              "raw_market_key": "HB",
+              "raw_path": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+              "raw_prices": [
+                0.91,
+                0.91
+              ],
+              "raw_sha256": "73d6078723febf62c213db24243eddefd4893e9a5687337ca5137d02c978fff1",
+              "raw_verified": true,
+              "received_at": "2026-12-31T20:04:27.721594+00:00",
+              "rule_evidence": "USER_CONFIRMED_PROJECT_POLICY_FULL_GAME_INCLUDING_OT_2026-09-15",
+              "selector_id": "3",
+              "source_array": [
+                0.91,
+                0.91,
+                "2026-12-31 13:00:24",
+                11.5,
+                1,
+                0,
+                0,
+                1
+              ],
+              "source_event_id": "1357282",
+              "source_main_flag": 1,
+              "source_market_key": "9447939",
+              "source_quote_at": "2026-12-31T05:00:24+00:00",
+              "source_timestamp_raw": "2026-12-31 13:00:24",
+              "source_timestamp_semantics": "LAST_CHANGE",
+              "status": "OBSERVED"
+            },
+            {
+              "bookmaker": "12",
+              "bookmaker_id": "7m-company:3",
+              "company_namespace": "3",
+              "comparison_scope": "PAPER_RESEARCH_ONLY",
+              "current_board_contract_verified": true,
+              "decimal_prices": [
+                1.9,
+                1.9
+              ],
+              "direction_verified": true,
+              "event_id": "7m:1357282",
+              "execution_verified": false,
+              "feed_provider": "7M",
+              "line_team1": null,
+              "main_or_alt": "MAIN",
+              "market_type": "TOTAL",
+              "observed_at": "2026-12-31T20:04:27.721594+00:00",
+              "ot_contract_status": "SOURCE_CONFIRMED_INCLUDING_OT",
+              "ot_rule": "INCLUDING_OT",
+              "parse_status": "PARSED_AND_NORMALIZED",
+              "period": "FULL_GAME",
+              "price_format": "HK",
+              "price_format_verified": true,
+              "quote_id": "05a9820943ad2e1f61333f3e",
+              "raw_line": 223.5,
+              "raw_market_key": "TP",
+              "raw_path": "/home/runner/work/odds/odds/.basketball-run/raw/repair_v22/20261231T195404_98b6a8c81d/post_history_7m_odds_3.raw",
+              "raw_prices": [
+                0.9,
+                0.9
+              ],
+              "raw_sha256": "73d6078723febf62c213db24243eddefd4893e9a5687337ca5137d02c978fff1",
+              "raw_verified": true,
+              "received_at": "2026-12-31T20:04:27.721594+00:00",
+              "rule_evidence": "USER_CONFIRMED_PROJECT_POLICY_FULL_GAME_INCLUDING_OT_2026-09-15",
+              "selector_id": "3",
+              "source_array": [
+                0.9,
+                0.9,
+                "2026-12-31 13:00:24",
+                223.5,
+                0,
+                0,
+                1
+              ],
+              "source_event_id": "1357282",
+              "source_main_flag": 1,
+              "source_market_key": "9447940",
+              "source_quote_at": "2026-12-31T05:00:24+00:00",
+              "source_timestamp_raw": "2026-12-31 13:00:24",
+              "source_timestamp_semantics": "LAST_CHANGE",
+              "status": "OBSERVED"
+            }
+          ]
+        }
+      }
     }
   ],
   "locked_rows": 1
